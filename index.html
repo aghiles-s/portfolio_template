@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Thomas Dubois</title>
+    <meta
+      name="description"
+      content="Portfolio de Thomas Dubois, Data & Cloud Engineer : expériences, compétences, réalisations et certifications en Big Data, AWS et gouvernance de la donnée."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/logos/AS.jpg" />
+    <link rel="alternate icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-G5yW0T+dUHRy0u6S09Zt39d6p47O6406KhnWY+oSPuDfDJNiEtSNRd+Xt5krhl0i9Bb19wWbnIL72Ww5yX1+4g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <div class="container">
+        <div class="logo">Thomas<span>.D</span></div>
+        <nav class="nav">
+          <button
+            class="nav__toggle"
+            aria-label="Ouvrir le menu"
+            aria-controls="primary-navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+          <ul class="nav__list" id="primary-navigation">
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#experience">Expérience</a></li>
+            <li><a href="#projects">Réalisations</a></li>
+            <li><a href="#education">Formations</a></li>
+            <li><a href="#extra">Langues & Intérêts</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <a class="btn btn--ghost" href="#contact">Télécharger CV</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" aria-label="Changer de thème">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__content">
+          <div class="hero__text">
+            <p class="hero__eyebrow">Data & Cloud Engineer</p>
+            <h1 class="hero__title">
+              Bonjour, je suis <span>Thomas</span>, Data & Cloud Engineer chez CloudData Solutions.
+            </h1>
+            <p class="hero__subtitle">
+              Je transforme les données en valeur métier en concevant des architectures cloud scalables et des pipelines
+              de traitement performants pour aider les entreprises à prendre des décisions data-driven.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#experience">Explorer mon parcours</a>
+              <a class="btn btn--ghost" href="#contact">Discuter d'un projet</a>
+            </div>
+            <div class="hero__socials">
+              <a href="https://github.com" aria-label="GitHub"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a href="https://www.linkedin.com" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+              <a href="mailto:contact@example.com" aria-label="Email"
+                ><i class="fa-solid fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+          <div class="hero__card">
+              <div class="profile">
+                <div class="profile__status">Ouvert aux opportunités</div>
+                <h2>Thomas Dubois</h2>
+                <p>Lyon, France · Remote</p>
+              <ul class="profile__stats">
+                <li>
+                  <span class="profile__stats-label">Expérience</span>
+                  <strong>4+ ans</strong>
+                </li>
+                <li>
+                  <span class="profile__stats-label">Disponibilité</span>
+                  <strong>Immédiate</strong>
+                </li>
+                <li>
+                  <span class="profile__stats-label">Localisation</span>
+                  <strong>Auvergne-Rhône-Alpes</strong>
+                </li>
+              </ul>
+            </div>
+            <div class="hero__card-glow"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container section__grid">
+          <div>
+            <div class="section__eyebrow">À propos</div>
+            <h2 class="section__title">Architecte data cloud, passionné par l'innovation</h2>
+            <p>
+              Actuellement Cloud Data Architect chez CloudVantage, je conçois et déploie des plateformes data modernes sur AWS et Azure.
+              Spécialisé dans l'orchestration de pipelines complexes et l'optimisation de coûts cloud, je transforme les défis 
+              techniques en opportunités business.
+            </p>
+            <p>
+              Passionné par l'innovation technologique, je combine expertise technique et vision stratégique pour créer des solutions
+              data qui impactent réellement les décisions métier. Mon approche : simplicité, performance et scalabilité.
+            </p>
+            <p>
+              Formé en ingénierie des systèmes distribués et certifié sur les principales plateformes cloud, j'ai développé une expertise
+              solide en architecture data moderne, de la conception à la mise en production, en passant par le monitoring et l'optimisation continue.
+            </p>
+          </div>
+          <div class="about__highlights">
+            <article>
+              <h3>Architecture & Cloud</h3>
+              <p>
+                Conception d'architectures data scalables sur AWS et Azure, optimisation de coûts cloud, 
+                infrastructure as code avec Terraform et CloudFormation, orchestration avec Kubernetes.
+              </p>
+            </article>
+            <article>
+              <h3>Data Engineering</h3>
+              <p>
+                Développement de pipelines ETL/ELT performants avec Apache Spark et Airflow, streaming temps réel avec Kafka,
+                data lakes et data warehouses modernes, qualité et gouvernance de la donnée.
+              </p>
+            </article>
+            <article>
+              <h3>Innovation & Leadership</h3>
+              <p>
+                POC et adoption de nouvelles technologies, mentoring d'équipes techniques, contribution open-source,
+                conférences et articles techniques sur l'écosystème data moderne.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--accent" id="skills">
+        <div class="container">
+          <div class="section__header">
+            <div>
+              <div class="section__eyebrow">Compétences</div>
+              <h2 class="section__title">Un socle Data & Cloud complet</h2>
+            </div>
+            <p class="section__subtitle">
+              J'allie maîtrise des environnements data, expertise cloud et culture DevOps pour concevoir des
+              plateformes robustes et observables.
+            </p>
+          </div>
+          <div class="skills">
+            <div class="skills__column">
+              <h3>Data Engineering</h3>
+              <ul>
+                <li>Python, PySpark, Java, C, VBA</li>
+                <li>Airflow, Dataiku, Databricks</li>
+                <li>Streaming Kafka, ingestion API</li>
+                <li>Automatisation RPA (UiPath, Selenium)</li>
+                <li>Administration de bases de données (Postgres, Oracle, DB2, MongoDB, Elasticsearch)</li>
+              </ul>
+            </div>
+            <div class="skills__column">
+              <h3>Cloud & Infrastructure</h3>
+              <ul>
+                <li>AWS (Athena, S3, Lambda, Glue, Step Functions)</li>
+                <li>GCP, Azure AD, Terraform (Infrastrucure As Code), Atlantis</li>
+                <li>DevOps : Jenkins, GitLab CI/CD, Docker, Ansible</li>
+                <li>Monitoring DataDog, SonarQube</li>
+              </ul>
+            </div>
+            <div class="skills__column">
+              <h3>Données & Analytics</h3>
+              <ul>
+                <li>SQL, NoSQL (Postgres, Oracle, DB2, MongoDB, Teradata)</li>
+                <li>DataViz : Power BI, Qlik Sense, Looker Studio</li>
+                <li>Qualité & gouvernance : DataGalaxy, Informatica</li>
+                <li>Machine Learning : Scikit-Learn</li>
+              </ul>
+            </div>
+            <div class="skills__column">
+              <h3>Leadership & Méthodes</h3>
+              <ul>
+                <li>Gestion de projet Agile / SAFe 6 (Jira, Loop)</li>
+                <li>Support technique & coordination multi-équipes</li>
+                <li>Documentation, automatisation & industrialisation</li>
+                <li>Communication bilingue FR / EN</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section__header">
+            <div>
+              <div class="section__eyebrow">Expérience</div>
+              <h2 class="section__title">Un parcours dédié à l'excellence technique</h2>
+            </div>
+            <p class="section__subtitle">
+              De l'architecture cloud à l'ingénierie de données, j'ai accompagné de nombreuses organisations dans leur 
+              transformation digitale, en alliant innovation technologique et pragmatisme opérationnel.
+            </p>
+          </div>
+          <div class="timeline">
+            <article class="timeline__item">
+              <div class="timeline__badge">Mars 2023 — Présent</div>
+              <div class="timeline__head">
+                <img class="company-logo" src="assets/logos/logo1.png" alt="Logo CloudVantage" />
+                <h3>Cloud Data Architect · CloudVantage - CDI</h3>
+              </div>
+              <p>
+                Architecture et déploiement de plateformes data cloud multi-tenant sur AWS, optimisation de coûts de 40%,
+                migration de 50+ pipelines legacy vers des architectures serverless, mise en place de stratégies de data governance.
+              </p>
+            </article>
+            <article class="timeline__item">
+              <div class="timeline__badge">Juin 2021 — Fév 2023</div>
+              <div class="timeline__head">
+                <img class="company-logo" src="assets/logos/logo1.png" alt="Logo CloudVantage" />
+                <h3>Senior Data Engineer · CloudVantage - CDI</h3>
+              </div>
+              <p>
+                Conception et développement de pipelines de streaming temps réel avec Kafka et Flink, 
+                implémentation de data lakes sur S3 avec partitionnement intelligent, création de dashboards 
+                de monitoring avec Grafana et Prometheus.
+              </p>
+            </article>
+            <article class="timeline__item">
+              <div class="timeline__badge">Sep 2020 — Mai 2021</div>
+              <div class="timeline__head">
+                <img class="company-logo" src="assets/logos/logo2.png" alt="Logo DataFlow Systems" />
+                <h3>Data Engineer · DataFlow Systems - CDD</h3>
+              </div>
+              <p>
+                Migration de l'infrastructure data on-premise vers Azure, développement de pipelines PySpark 
+                pour le traitement de données IoT, mise en place de processus de qualité de données automatisés.
+              </p>
+            </article>
+            <article class="timeline__item">
+              <div class="timeline__badge">Fév 2019 — Août 2020</div>
+              <div class="timeline__head">
+                <img class="company-logo" src="assets/logos/logo3.png" alt="Logo TechStart" />
+                <h3>Data Engineer Junior · TechStart - CDI</h3>
+              </div>
+              <p>
+                Développement de scripts Python pour l'automatisation de tâches ETL, maintenance de bases de données PostgreSQL,
+                création de rapports analytiques avec Tableau, support technique pour les équipes data science.
+              </p>
+            </article>
+            <article class="timeline__item">
+              <div class="timeline__badge">Juil 2018 — Jan 2019</div>
+              <div class="timeline__head">
+                <img class="company-logo" src="assets/logos/logo3.png" alt="Logo Analytics Pro" />
+                <h3>Stagiaire Data Engineering · Analytics Pro - Stage</h3>
+              </div>
+              <p>
+                Développement d'un système de collecte et d'analyse de logs applicatifs, création de dashboards 
+                de monitoring avec Elasticsearch et Kibana, documentation technique des processus data.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--accent" id="projects">
+        <div class="container">
+          <div class="section__header">
+            <div>
+              <div class="section__eyebrow">Réalisations</div>
+              <h2 class="section__title">Projets techniques d'envergure</h2>
+            </div>
+            <p class="section__subtitle">
+              Des architectures cloud scalables aux pipelines de streaming temps réel, découvrez les projets qui ont 
+              façonné mon expertise technique.
+            </p>
+          </div>
+          <div class="projects">
+            <article class="project-card">
+              <div class="project-card__badge">Cloud Architecture</div>
+              <h3 class="project-card__title">
+                <img class="project-card__logo" src="assets/logos/logo1.png" alt="Logo CloudVantage" />
+                Plateforme Data Cloud Multi-Tenant
+              </h3>
+              <p>
+                Architecture et déploiement d'une plateforme data cloud serverless sur AWS supportant 20+ clients simultanés.
+                Mise en place de stratégies d'isolation des données, optimisation des coûts avec Reserved Instances et 
+                auto-scaling intelligent.
+              </p>
+              <ul>
+                <li>AWS Lambda · Step Functions · EMR</li>
+                <li>Python · Terraform · CloudFormation</li>
+                <li>DynamoDB · S3 · CloudWatch</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#experience" class="btn btn--ghost">Voir l'expérience</a>
+                <a href="https://www.linkedin.com" aria-label="LinkedIn"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-card__badge">Streaming & Real-Time</div>
+              <h3 class="project-card__title">
+                <img class="project-card__logo" src="assets/logos/logo2.png" alt="Logo DataFlow Systems" />
+                Pipeline Streaming Temps Réel
+              </h3>
+              <p>
+                Conception d'un système de streaming temps réel pour le traitement de 10M+ événements/jour avec Kafka et Flink.
+                Implémentation de fenêtres temporelles, agrégations complexes et alerting automatique sur anomalies détectées.
+              </p>
+              <ul>
+                <li>Apache Kafka · Apache Flink</li>
+                <li>Scala · Java · Kubernetes</li>
+                <li>Prometheus · Grafana</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#experience" class="btn btn--ghost">Voir l'expérience</a>
+                <a href="https://www.linkedin.com" aria-label="LinkedIn"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-card__badge">Data Migration</div>
+              <h3 class="project-card__title">
+                <img class="project-card__logo" src="assets/logos/logo3.png" alt="Logo TechStart" />
+                Migration Cloud Azure
+              </h3>
+              <p>
+                Migration complète d'une infrastructure data on-premise vers Azure Data Factory et Synapse Analytics.
+                Transformation de 30+ pipelines ETL, optimisation des performances et réduction des coûts opérationnels de 35%.
+              </p>
+              <ul>
+                <li>Azure Data Factory · Synapse</li>
+                <li>PySpark · SQL Server</li>
+                <li>Azure DevOps · ARM Templates</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#experience" class="btn btn--ghost">Voir l'expérience</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-card__badge">Open Source</div>
+              <h3>Data Quality Framework</h3>
+              <p>
+                Développement d'un framework open-source pour la validation et la qualité de données en Python.
+                Support de multiples sources (S3, PostgreSQL, MongoDB), règles de validation configurables et 
+                génération automatique de rapports de qualité.
+              </p>
+              <ul>
+                <li>Python · Pandas · Great Expectations</li>
+                <li>Docker · CI/CD · pytest</li>
+                <li>Documentation · API REST</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="https://github.com" class="btn btn--ghost">Voir le projet</a>
+                <a href="https://github.com" aria-label="GitHub"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section__header">
+            <div>
+              <div class="section__eyebrow">Formations & Certifications</div>
+              <h2 class="section__title">Formation continue et certifications</h2>
+            </div>
+          </div>
+          <div class="education">
+            <div class="education__column">
+              <h3>Formations</h3>
+              <ul class="credential-list">
+                <li>
+                  <div class="credential-list__title">Master Ingénierie des Systèmes Distribués</div>
+                  <div class="credential-list__meta">Institut Supérieur de Technologies Avancées · Sep 2017 — Juin 2019</div>
+                  <p>Spécialisation en architecture distribuée, cloud computing, big data et systèmes scalables. 
+                  Mémoire sur l'optimisation de pipelines de traitement de données massives.</p>
+                </li>
+                <li>
+                  <div class="credential-list__title">Licence Informatique</div>
+                  <div class="credential-list__meta">Université Polytechnique de Lyon · Sep 2014 — Juin 2017</div>
+                  <p>Formation en algorithmique avancée, bases de données distribuées, systèmes d'exploitation et 
+                  architectures réseau. Projet de fin d'études sur la création d'un système de cache distribué.</p>
+                </li>
+                <li>
+                  <div class="credential-list__title">DUT Informatique</div>
+                  <div class="credential-list__meta">IUT de Technologie · Sep 2012 — Juin 2014</div>
+                  <p>Fondamentaux en programmation orientée objet, bases de données relationnelles, réseaux et 
+                  développement web. Stage en entreprise : développement d'applications web.</p>
+                </li>
+              </ul>
+            </div>
+            <div class="education__column">
+              <h3>Certifications</h3>
+              <ul class="credential-list">
+                <li>
+                  <div class="credential-list__title">AWS Certified Solutions Architect - Professional</div>
+                  <div class="credential-list__meta">Amazon Web Services · 2022</div>
+                </li>
+                <li>
+                  <div class="credential-list__title">Azure Data Engineer Associate</div>
+                  <div class="credential-list__meta">Microsoft · 2021</div>
+                </li>
+                <li>
+                  <div class="credential-list__title">Databricks Certified Data Engineer Professional</div>
+                  <div class="credential-list__meta">Databricks · 2021</div>
+                </li>
+                <li>
+                  <div class="credential-list__title">Kubernetes Administrator (CKA)</div>
+                  <div class="credential-list__meta">Cloud Native Computing Foundation · 2020</div>
+                </li>
+                <li>
+                  <div class="credential-list__title">TOEIC 920 / 990</div>
+                  <div class="credential-list__meta">ETS Global · 2019</div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--accent" id="extra">
+        <div class="container">
+          <div class="section__header">
+            <div>
+              <div class="section__eyebrow">Langues & Centres d'intérêt</div>
+              <h2 class="section__title">Au-delà du technique</h2>
+            </div>
+          </div>
+          <div class="extras">
+            <div class="skills__column">
+              <h3>Langues</h3>
+              <ul>
+                <li>Français · Bilingue</li>
+                <li>Anglais · Niveau C1 (TOEIC 920)</li>
+                <li>Espagnol · Niveau B1</li>
+              </ul>
+            </div>
+            <div class="skills__column">
+              <h3>Centres d'intérêt</h3>
+              <ul>
+                <li>Contributions open-source · Projets data</li>
+                <li>Randonnée & Escalade</li>
+                <li>Blog technique & Conférences tech</li>
+              </ul>
+            </div>
+            <div class="skills__column">
+              <h3>Profils</h3>
+              <ul>
+                <li><a href="https://www.linkedin.com">LinkedIn</a></li>
+                <li><a href="https://github.com">GitHub</a></li>
+                <li><a href="https://www.datacamp.com">DataCamp</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--accent" id="contact">
+        <div class="container contact">
+          <div>
+            <div class="section__eyebrow">Contact</div>
+            <h2 class="section__title">Construisons ensemble votre prochaine réussite</h2>
+            <p>
+              Parlons de vos enjeux data. Audit de plateforme, industrialisation de pipelines ou accompagnement cloud :
+              je suis disponible pour échanger et co-construire des solutions sur-mesure.
+            </p>
+            <ul class="contact__links">
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:contact@example.com">contact@example.com</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+33600000000">+33 6 XX XX XX XX</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                Paris, France
+              </li>
+            </ul>
+          </div>
+          <form class="contact__form">
+            <div class="form-field">
+              <label for="name">Nom *</label>
+              <input id="name" name="name" type="text" placeholder="Votre nom" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email *</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="nom@entreprise.com"
+                required
+              />
+            </div>
+            <div class="form-field">
+              <label for="mission">Type de mission (optionnel)</label>
+              <select id="mission" name="mission">
+                <option value="">Sélectionnez une option</option>
+                <option value="audit">Audit plateforme & gouvernance data</option>
+                <option value="modernisation">Modernisation / migration cloud</option>
+                <option value="industrialisation">Industrialisation de pipelines</option>
+                <option value="accompagnement">Accompagnement data & IA</option>
+                <option value="autre">Autre besoin</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Parlez-moi de votre projet..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--stretch">
+              Envoyer le message
+            </button>
+            <p class="form__note">
+              * Les champs obligatoires. Le formulaire envoie un email via votre client
+              préféré.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <div class="logo">M. <span>Alex</span></div>
+          <p>
+            Data & Cloud Engineer · Conception de solutions Big Data scalables et orientées métier.
+          </p>
+        </div>
+        <div class="footer__links">
+          <a href="#projects">Réalisations</a>
+          <a href="#education">Formations</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__copy">
+          © <span id="copyright-year"></span> Alex M. Tous droits réservés.
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Revenir en haut">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
